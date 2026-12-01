@@ -8,39 +8,39 @@
       "id": 803,
       "main": "Clouds",
       "description": "broken clouds",
-      "icon": "04n"
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
     "temp": 16.33,
-    "feels_like": 15.09,
+    "feels_like": 15.17,
     "temp_min": 15.89,
     "temp_max": 16.33,
     "pressure": 1013,
-    "humidity": 41,
+    "humidity": 44,
     "sea_level": 1013,
     "grnd_level": 1009
   },
   "visibility": 10000,
   "wind": {
-    "speed": 6.69,
-    "deg": 340
+    "speed": 7.2,
+    "deg": 350
   },
   "clouds": {
     "all": 75
   },
-  "dt": 1796071822,
+  "dt": 1796120621,
   "sys": {
     "type": 1,
     "id": 6956,
     "country": "TR",
-    "sunrise": 1796014208,
-    "sunset": 1796049699
+    "sunrise": 1796100665,
+    "sunset": 1796136086
   },
   "timezone": 10800,
   "id": 323776,
   "name": "Antalya Province",
   "cod": 200,
-  "_last_updated_utc": "2026-11-30T20:50:22.929Z"
+  "_last_updated_utc": "2026-12-01T10:23:41.317Z"
 }
