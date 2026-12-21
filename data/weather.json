@@ -17,20 +17,20 @@
     "feels_like": 10.66,
     "temp_min": 10.89,
     "temp_max": 11.33,
-    "pressure": 1028,
+    "pressure": 1027,
     "humidity": 82,
-    "sea_level": 1028,
-    "grnd_level": 1024
+    "sea_level": 1027,
+    "grnd_level": 1023
   },
   "visibility": 10000,
   "wind": {
-    "speed": 3.09,
-    "deg": 330
+    "speed": 2.57,
+    "deg": 360
   },
   "clouds": {
     "all": 75
   },
-  "dt": 1797807839,
+  "dt": 1797825735,
   "sys": {
     "type": 1,
     "id": 6956,
@@ -42,5 +42,5 @@
   "id": 323776,
   "name": "Antalya Province",
   "cod": 200,
-  "_last_updated_utc": "2026-12-20T23:03:59.789Z"
+  "_last_updated_utc": "2026-12-21T04:04:24.157Z"
 }
