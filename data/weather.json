@@ -13,34 +13,34 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 13.33,
-    "feels_like": 12.47,
-    "temp_min": 13.11,
-    "temp_max": 13.33,
-    "pressure": 1022,
-    "humidity": 67,
-    "sea_level": 1022,
-    "grnd_level": 1018
+    "temp": 10.33,
+    "feels_like": 9.04,
+    "temp_min": 10.33,
+    "temp_max": 10.33,
+    "pressure": 1021,
+    "humidity": 62,
+    "sea_level": 1021,
+    "grnd_level": 1017
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.06,
-    "deg": 310
+    "speed": 2.57,
+    "deg": 360
   },
   "clouds": {
     "all": 75
   },
-  "dt": 1798045103,
+  "dt": 1798065355,
   "sys": {
     "type": 1,
     "id": 6956,
     "country": "TR",
-    "sunrise": 1798002412,
-    "sunset": 1798037110
+    "sunrise": 1798088838,
+    "sunset": 1798123542
   },
   "timezone": 10800,
   "id": 323776,
   "name": "Antalya Province",
   "cod": 200,
-  "_last_updated_utc": "2026-12-23T17:01:05.957Z"
+  "_last_updated_utc": "2026-12-23T22:35:55.681Z"
 }
